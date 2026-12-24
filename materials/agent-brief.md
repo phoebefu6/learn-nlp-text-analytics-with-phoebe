@@ -79,7 +79,7 @@ training labels"; the logistic rungs have a "What the logistic model learned" pa
   the map does not give; write "# your numbers will be close, not identical" instead.
 - Contested or missing evidence: teach the disagreement; never resolve what the literature has not.
 - Citations in the exact form of the map's appendix; anything marked reported is "reported".
-- NEVER "draw" or "draws"; say the mechanism ("decided by row order", "arbitrary", "a
+- Describe chance in plain words; say the mechanism ("decided by row order", "arbitrary", "a
   random draw").
 - Default to the English word. No Chinese terms.
 - No cross marks anywhere (✗ ✘ ✕ ❌ ×): label states in words. Ticks only in the coverage pills.
